@@ -141,9 +141,3 @@ The following steps detail how you can request for your changes to be merged int
 You should end up with a pull request which will request to commit into _turbot:master_ from _omerosaienni:master_
 
 ![Compare across forks](https://github.com/turbot/tdk/wiki/contributing/example-pull-request.png)
-
-#### Unanswered questions
-
-1. Who does the user assign the Pull Request to for review?
-2. What labels do we use?
-3. Do we assign it a project?
