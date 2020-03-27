@@ -19,7 +19,7 @@ To submit changes, you will have to fork the repository and apply your changes t
 1. On GitHub, navigate to the [TDK repository](https://github.com/turbot/tdk)
 2. On the top-right corner of the page, click **Fork**
 
-   ![Fork](https://github.com/turbotio/contributing/wiki/images/fork.png "Fork")
+   ![Fork](https://github.com/turbotio/tdk/wiki/contributing/fork.png "Fork")
 
 3. Choose the user name for the fork
 
@@ -128,11 +128,11 @@ The following steps detail how you can request for your changes to be merged int
 
 2. Click button **New pull request**
 
-   ![New pull request](https://github.com/turbotio/contributing/wiki/images/new-pull-request.png)
+   ![New pull request](https://github.com/turbotio/tdk/wiki/contributing/new-pull-request.png)
 
 3. On the comparing change view, ensure that you are **compare across forks** is enabled
 
-   ![Compare across forks](https://github.com/turbotio/contributing/wiki/images/comparing-changes.png)
+   ![Compare across forks](https://github.com/turbotio/tdk/wiki/contributing/comparing-changes.png)
 
 4. Click the button **Create pull request**
 5. Add details
@@ -140,7 +140,7 @@ The following steps detail how you can request for your changes to be merged int
 
 You should end up with a pull request which will request to commit into _turbot:master_ from _omerosaienni:master_
 
-![Compare across forks](https://github.com/turbotio/contributing/wiki/images/example-pull-request.png)
+![Compare across forks](https://github.com/turbotio/tdk/wiki/contributing/example-pull-request.png)
 
 #### Unanswered questions
 
