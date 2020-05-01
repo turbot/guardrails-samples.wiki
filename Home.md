@@ -4,6 +4,9 @@ Turbot Development Kit (TDK) provides governance architects and developers autom
 
 The [TDK repository](https://github.com/turbot/tdk) is a Public Open Source Repository.
 
+## Style guide
+All code submitted should follow the TDK [style guide]()
+
 ## How do I submit changes?
 
 To submit changes, you will have to fork the repository and apply your changes there. The process of how to get your changes synced back to the upstream repository is detailed in this document.
