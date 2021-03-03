@@ -1,10 +1,12 @@
+## General
+
 ### Inline Comments
 
 - All inline comments should not exceed 120 character per line.
 
-# Terraform
+## Terraform
 
-## Files
+### Files
 - All Turbot policies should be grouped together with filename `*_policies.tf`
 - All Terraform scripts should have a functioning example with the filename `demo.tfvars`
 - All Variables should be grouped together in a file `variables.tf`
@@ -13,7 +15,7 @@
 - Smart folders can live in their own file called `smart_folders.tf`
 - **NOTE** We need a standard for naming of files which contains cloud specific resources
 
-## Turbot policies
+### Turbot policies
 
 When creating a Turbot policy item in Terraform, the item must contain the following comments
 - Name of policy
