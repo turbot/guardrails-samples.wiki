@@ -25,7 +25,7 @@ Once complete, the process to submit a PR is found [below](#submitting-changes)
 
 ### Style guide
 
-All code submitted should follow the TDK [style guide](https://github.com/turbot/tdk/wiki/Style-Guide)
+All code submitted should follow the TDK [style guide](https://github.com/turbot/tdk/wiki/Style-Guide).
 
 ## Issue management
 
@@ -36,7 +36,7 @@ This section is broken up into three topics
 
 ### Create the issue
 
-The following steps detail how you can create a new issue for the TDK
+The following steps detail how you can create a new issue for the TDK.
 
 1. On GitHub, navigate to the TDK repository issue tab
    `https://github.com/turbot/tdk/issues`
@@ -47,7 +47,7 @@ The following steps detail how you can create a new issue for the TDK
 
 ### Working the issue
 
-The following steps detail how to take ownership of the issue
+The following steps detail how to take ownership of the issue.
 
 1. Open issue in GitHub
 2. On top right hand corner, select yourself as the assignee
@@ -55,9 +55,15 @@ The following steps detail how to take ownership of the issue
 
 **NOTE:** All issues should be on their own branch and not off the fork's master branch
 
+### Branch management
+
+Branch naming convention is `tdk-#<issue-number>`.
+
+Example: the branch name for issue #123 should be `tdk-#123`
+
 ### Submitting changes
 
-The following steps detail how you can request for your changes to be merged into the upstream repository
+The following steps detail how you can request for your changes to be merged into the upstream repository.
 
 1. On GitHub, navigate to the TDK repository pull request tab
 
@@ -66,11 +72,9 @@ The following steps detail how you can request for your changes to be merged int
 2. On top-right corner, click **New pull request**
 3. When creating the pull request, ensure that _compare across forks_ is enabled
 4. Click the button **Create pull request**
-5. Add details
-
-   **Note:** The settings for **Allow edits from maintainers** is up to you
-
-6. Click the button **Create pull request**
+5. The title for the PR should be the same as the title of the issue with the issue number added to the end of the title.
+6. Add to the opening discription the phrase `closes #<issue-number>`
+7. Click the button **Create pull request**
 
 #### Example: Submitting changes
 
@@ -85,20 +89,26 @@ The following steps detail how you can request for your changes to be merged int
    ![Compare across forks](https://github.com/turbot/tdk/wiki/contributing/comparing-changes.png)
 
 4. Click the button **Create pull request**
-5. Add details
-   Ensure that the text, `closes #<issue-number>` is in your opening discription in order to link the issue to the PR, ex. `closes #123`
-6. Click the button **Create pull request**
+5. The title for the PR should be the same as the title of the issue with the issue number added to the end of the title.
+   Example: `Baseline - Create baseline GCP policies #123`
+6. Add to the opening discription the phrase `closes #<issue-number>`
+   Example: `closes #123`
+7. Click the button **Create pull request**
 
 You should end up with a pull request which will request to commit into _turbot:master_ from _omerosaienni:master_
 
 ![Compare across forks](https://github.com/turbot/tdk/wiki/contributing/example-pull-request.png)
 
+### Final commit message
+
+The PR's final comment message will be in the format: `<section> - <short description> #<issue number> (#<PR number>)`.
+Example: `Baseline - Create baseline GCP policies #123 (#124)`
+
 ## Fork management
 
-To submit changes, you will have to fork the repository and apply your changes there. The process of how to get your changes synced back to the upstream repository is detailed in this document.
+To submit changes, you will have to [fork](#creation-of-initial-fork) the repository and apply your changes there.
 
-This section will details on how to create the initial fork, configure the fork to track upstream changes and further
-details of how to keep this fork in sync with the upstream (TDK) master branch.
+The process to sync upstream changes are detailed in [synchronising upstream changes](#synchronising-upstream-changes) section.
 
 ### Why fork?
 
