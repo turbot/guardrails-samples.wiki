@@ -86,6 +86,7 @@ The following steps detail how you can request for your changes to be merged int
 
 4. Click the button **Create pull request**
 5. Add details
+   Ensure that the text, `closes #<issue-number>` is in your opening discription in order to link the issue to the PR, ex. `closes #123`
 6. Click the button **Create pull request**
 
 You should end up with a pull request which will request to commit into _turbot:master_ from _omerosaienni:master_
