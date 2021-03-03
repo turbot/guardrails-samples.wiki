@@ -7,21 +7,21 @@ The [TDK repository](https://github.com/turbot/tdk) is a Public Open Source Repo
 A forked repository is required by anyone seeking to submit changes to the TDK.
 This document is broken up into three parts:
 
-- [Contribution guide](#contribution-guide)
-- [Issue management](#issue-management)
-- [Fork management](#fork-management)
+- [Contribution guide](#contribution_guide)
+- [Issue management](#issue_management)
+- [Fork management](#fork_management)
 
 ## Contribution guide
 
 In order to contribute to the TDK, all contributors are expected to fork the repository.
-More details on [fork management](#fork-management) can be found later in this document.
+More details on [fork management](#fork_management) can be found later in this document.
 
 TDK contributions should have an accompaning [issue](#issue_management).
 
 TDK requires that each feature or bug submission be on its own branch.
 Branch naming convention is `tdk-#<issue-number>`. For example the branch name for issue #123 should be `tdk-#123`.
 
-Once complete, the process to submit a PR is found [below](#submitting-changes)
+Once complete, the process to submit a PR is found [below](#submitting_changes)
 
 ### Style guide
 
@@ -31,8 +31,8 @@ All code submitted should follow the TDK [style guide](https://github.com/turbot
 
 This section is broken up into three topics
 
-- [Create the issue](#create-the-issue)
-- [Submitting changes](#submitting-changes)
+- [Create the issue](#create_the_issue)
+- [Submitting changes](#submitting_changes)
 
 ### Create the issue
 
@@ -106,9 +106,9 @@ Example: `Baseline - Create baseline GCP policies #123 (#124)`
 
 ## Fork management
 
-To submit changes, you will have to [fork](#creation-of-initial-fork) the repository and apply your changes there.
+To submit changes, you will have to [fork](#creation_of_initial_fork) the repository and apply your changes there.
 
-The process to sync upstream changes are detailed in [synchronising upstream changes](#synchronising-upstream-changes) section.
+The process to sync upstream changes are detailed in [synchronising upstream changes](#synchronising_upstream_changes) section.
 
 ### Why fork?
 
