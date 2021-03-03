@@ -7,11 +7,23 @@ The [TDK repository](https://github.com/turbot/tdk) is a Public Open Source Repo
 A forked repository is required by anyone seeking to submit changes to the TDK.
 This document is broken up into three parts:
 
-- [Style guide](#style-guide)
+- [Contribution guide](#contribution-guide)
 - [Issue management](#issue-management)
-- [Creating TDK fork](#creating-tdk-fork)
+- [Fork management](#fork-management)
 
-## Style guide
+## Contribution guide
+
+In order to contribute to the TDK, all contributors are expected to fork the repository.
+More details on [fork management](#fork-management) can be found later in this document.
+
+TDK contributions should have an accompaning [issue](#issue_management).
+
+TDK requires that each feature or bug submission be on its own branch.
+Branch naming convention is `tdk-#<issue-number>`. For example the branch name for issue #123 should be `tdk-#123`.
+
+Once complete, the process to submit a PR is found [below](#submitting-changes)
+
+### Style guide
 
 All code submitted should follow the TDK [style guide](https://github.com/turbot/tdk/wiki/Style-Guide)
 
@@ -20,16 +32,28 @@ All code submitted should follow the TDK [style guide](https://github.com/turbot
 This section is broken up into three topics
 
 - [Create the issue](#create-the-issue)
-- [Create the PR](#create-the-pr)
 - [Submitting changes](#submitting-changes)
 
 ### Create the issue
 
-TO DO
+The following steps detail how you can create a new issue for the TDK
 
-### Create the PR
+1. On GitHub, navigate to the TDK repository issue tab
+   `https://github.com/turbot/tdk/issues`
+2. On top-right corner, click **New issue**
+3. Choose the issue type from the list
+4. Fill details in the issue
+5. If possible, attach the issue to the `Issue Management` project board `https://github.com/turbot/tdk/projects/1`
 
-TO DO
+### Working the issue
+
+The following steps detail how to take ownership of the issue
+
+1. Open issue in GitHub
+2. On top right hand corner, select yourself as the assignee
+3. Ensure that issue is on the `Issue Management` project board
+
+**NOTE:** All issues should be on their own branch and not off the fork's master branch
 
 ### Submitting changes
 
@@ -40,7 +64,7 @@ The following steps detail how you can request for your changes to be merged int
    `https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/pulls`
 
 2. On top-right corner, click **New pull request**
-3. When creating the pull, ensure that _compare across forks_ is enabled
+3. When creating the pull request, ensure that _compare across forks_ is enabled
 4. Click the button **Create pull request**
 5. Add details
 
@@ -68,9 +92,12 @@ You should end up with a pull request which will request to commit into _turbot:
 
 ![Compare across forks](https://github.com/turbot/tdk/wiki/contributing/example-pull-request.png)
 
-## Creating TDK fork
+## Fork management
 
 To submit changes, you will have to fork the repository and apply your changes there. The process of how to get your changes synced back to the upstream repository is detailed in this document.
+
+This section will details on how to create the initial fork, configure the fork to track upstream changes and further
+details of how to keep this fork in sync with the upstream (TDK) master branch.
 
 ### Why fork?
 
@@ -78,7 +105,7 @@ To submit changes, you will have to fork the repository and apply your changes t
 - Can fetch updates from the upstream TDK repository.
 - Can raise pull requests to submit changes to the upstream TDK repository.
 
-### How to fork TDK repository
+### Creation of initial fork
 
 1. On GitHub, navigate to the [TDK repository](https://github.com/turbot/tdk)
 2. On the top-right corner of the page, click **Fork**
@@ -87,7 +114,7 @@ To submit changes, you will have to fork the repository and apply your changes t
 
 3. Choose the user name for the fork
 
-### How to configure upstream synchronization
+#### Configure upstream synchronization
 
 1. Clone the new repository
 
@@ -100,7 +127,7 @@ To submit changes, you will have to fork the repository and apply your changes t
    git remote add upstream http://github.com/turbot/tdk.git
    ```
 
-#### Example: How to configure upstream synchronization
+##### Example: How to configure upstream synchronization
 
 For this example, I forked the [upstream TDK repository](https://github.com/turbot/tdk) to create the [remote TDK repository](https://github.com/omerosaienni/tdk) under the user name `omerosaienni`.
 
@@ -135,7 +162,7 @@ To configure the synchronization with the upstream repository
 
 This completes the configuration to set up your new fork to track the upstream repository on your local machine.
 
-### How to sync upstream changes into your fork
+### Synchronising upstream changes
 
 The following steps detail how you can synchronize your repository with the upstream repository.
 
