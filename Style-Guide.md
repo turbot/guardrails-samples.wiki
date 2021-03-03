@@ -11,6 +11,7 @@
 - All Providers should be grouped together in a file `providers.tf`
 - All variables should have a Terraform output item show the current value in file `outputs.tf`
 - Smart folders can live in their own file called `smart_folders.tf`
+- *NOTE* We need a standard for naming of files which contains cloud specific resources
 
 ## Turbot policies
 
